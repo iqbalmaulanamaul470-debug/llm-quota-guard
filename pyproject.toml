@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-quota-guard"
+version = "0.1.0"
+description = "CLI monitor and fallback-chain generator for multi-provider LLM quotas"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+llm-quota-guard = "llm_quota_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

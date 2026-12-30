@@ -1,0 +1,41 @@
+{
+  "providers": {
+    "gemini": {
+      "enabled": true,
+      "model": "gemini-2.0-flash",
+      "api_key_env": "GEMINI_API_KEY",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    "openrouter": {
+      "enabled": true,
+      "model": "openai/gpt-4o-mini",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "base_url": "https://openrouter.ai/api/v1"
+    },
+    "nous": {
+      "enabled": true,
+      "model": "default",
+      "api_key_env": "NOUS_API_KEY",
+      "base_url": "https://api.nousresearch.com/v1"
+    },
+    "ollama": {
+      "enabled": true,
+      "model": "qwen2.5:3b",
+      "api_key_env": null,
+      "base_url": "http://127.0.0.1:11434"
+    }
+  },
+  "quotas": {
+    "gemini": {"gemini-2.0-flash": 1000000},
+    "openrouter": {"openai/gpt-4o-mini": 500000},
+    "nous": {"default": 200000},
+    "ollama": {"qwen2.5:3b": 0}
+  },
+  "defaults": {
+    "order": ["ollama", "nous", "openrouter", "gemini"]
+  },
+  "logs": {
+    "paths": ["~/logs/hermes.jsonl"],
+    "day": "2026-12-30"
+  }
+}
